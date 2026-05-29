@@ -1,0 +1,73 @@
+sushi_mango_restaurant/
+├── client/
+│   ├── public/
+│   ├── src/
+│   │   ├── components/
+│   │   │   ├── CartContext.jsx
+│   │   │   ├── Header.jsx
+│   │   │   ├── Footer.jsx
+│   │   │   ├── Loader.jsx
+│   │   │   ├── Loader.css
+│   │   │   ├── Slider.jsx
+│   │   │   ├── Product/
+│   │   │   │    ├── ProductCard.jsx
+│   │   │   │    └── ProductModal.jsx
+│   │   │   └── admin/
+│   │   │       └── AdminLayout.jsx
+│   │   ├── context/
+│   │   │   ├── CartContext.jsx
+│   │   │   └── AuthContext.jsx
+│   │   ├── pages/
+│   │   │   ├── Category.jsx
+│   │   │   ├── OrderConfirmation.jsx
+│   │   │   ├── About.jsx
+│   │   │   ├── AdminLogin.jsx
+│   │   │   ├── ContactUs.jsx
+│   │   │   ├── DeliveryInfo.jsx
+│   │   │   ├── Home.jsx
+│   │   │   ├── NotFound.jsx   (optional fallback)
+│   │   │   ├── OrderSuccess.jsx  (optional fallback)
+│   │   │   ├── Product.jsx
+│   │   │   ├── SingleProduct.jsx   (optional fallback)
+│   │   │   └── admin/
+│   │   │       ├── Orders.jsx
+│   │   │       ├── Products.jsx
+│   │   │       ├── Categories.jsx
+│   │   │       └── Staff.jsx
+│   │   ├── router/
+│   │   │   ├── index.jsx
+│   │   │   └── AdminRouter.jsx
+│   │   ├── public/
+│   │   │   ├── images/
+│   │   │       └── all images 
+│   │   ├── utils/
+│   │   │   ├── cloudinary.js
+│   │   │   ├── telegram.js
+│   │   │   └── googleSheet.js
+│   │   ├── main.jsx
+│   │   ├── App.jsx
+│   │   ├── App.css
+│   │   ├── firebase.js
+│   │   ├── styles.css
+│   │   ├── index.html
+│   │   ├── package.json
+│   │   ├── package-lock.json
+│   │   └── vite.config.js
+├── server/
+│   ├── server.js
+│   ├── package.json
+│   ├── package-lock.json
+│   ├── staffRoutes.js
+│   ├── config/
+│   │     └── ServiceAccountKey.json
+│   └── public/  (files for production th react app)
+│         ├── assets/ (assets dynamically created by react)
+│         └──index.html        (production indexfile )
+├── functions/ (Firebase functions listed in function folders )
+│   ├── index.js (firebase functions) // 
+│   ├── package.json
+│   ├── package-lock.json
+│   └── .gitinore
+├── .firebaserc
+├── firbase-debug.log
+└── Firebase configuration files, etc.

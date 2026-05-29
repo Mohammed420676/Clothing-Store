@@ -1,0 +1,314 @@
+/* ThreadLine — clothing store theme overrides */
+
+:root {
+  --primary-color: #1a1a1a;
+  --secondary-color: #ffffff;
+  --accent-color: #c9a227;
+  --text-color-light: #fff;
+  --text-color-dark: #1a1a1a;
+  --surface-muted: #f7f5f2;
+  --border-soft: #e8e4df;
+  --font-display: "Georgia", "Times New Roman", serif;
+}
+
+body {
+  background-color: var(--surface-muted);
+  color: var(--text-color-dark);
+  min-height: 100vh;
+}
+
+body.admin-route {
+  background: linear-gradient(180deg, #f0ede8 0%, var(--surface-muted) 120px);
+}
+
+/* Legacy header hidden — replaced by .site-header */
+.header,
+.header-container {
+  display: none !important;
+}
+
+/* Product grid uses .fashion-card (see ProductCard.css) */
+.product-grid {
+  gap: 1.5rem !important;
+}
+
+/* Cart — sleek drawer */
+.cart-sidebar {
+  right: -440px;
+  width: 420px;
+  padding: 0;
+  background: #fff;
+  box-shadow: -8px 0 40px rgba(0, 0, 0, 0.12);
+  backdrop-filter: none;
+}
+
+.cart-sidebar.open {
+  right: 0;
+}
+
+.cartSidebarContent {
+  gap: 0;
+  height: 100%;
+}
+
+.cart-sidebar-section {
+  border-radius: 0;
+  background: #fff;
+  border-bottom: 1px solid var(--border-soft);
+  padding: 1.25rem 1.5rem;
+}
+
+.cart-sidebar-section.cart-section-items {
+  background: var(--surface-muted);
+}
+
+.cart-sidebar-header h2 {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.cart-sidebar-header button {
+  color: var(--primary-color);
+  line-height: 1;
+}
+
+.cart-item img {
+  width: 72px;
+  height: 96px;
+  border-radius: 2px;
+}
+
+.cart-item-actions .qtySelector,
+.cart-item-actions .cartDeleteBtn {
+  border-radius: 2px;
+  background: var(--primary-color);
+}
+
+.cart-sidebar-footer .total-cost {
+  font-size: 1.1rem;
+  padding: 0.75rem 0;
+  border-top: 2px solid var(--primary-color);
+}
+
+.cart-sidebar-footer button.btn {
+  width: 100%;
+  max-width: none;
+  background: var(--accent-color);
+  color: var(--primary-color);
+  letter-spacing: 0.12em;
+  font-weight: 800;
+  margin: 0;
+}
+
+.cart-sidebar-section input,
+.cart-sidebar-section textarea {
+  border: 1px solid var(--border-soft);
+  border-radius: 2px;
+  padding: 0.6rem 0.75rem;
+}
+
+.empty-cart-message {
+  text-align: center;
+  color: #888;
+  padding: 2rem 0;
+}
+
+/* Admin — modern dashboard */
+.admin-layout .admin-sidebar {
+  background: linear-gradient(180deg, #1a1a1a 0%, #2d2d2d 100%);
+  width: 260px;
+  border-right: 3px solid var(--accent-color);
+}
+
+.admin-layout .sidebar-header h2 {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  letter-spacing: 0.06em;
+  color: var(--accent-color);
+}
+
+.admin-layout .sidebar-nav a {
+  border-radius: 2px;
+  font-size: 0.95rem;
+  letter-spacing: 0.03em;
+}
+
+.admin-layout .sidebar-nav a:hover,
+.admin-layout .sidebar-nav a.active {
+  background: rgba(201, 162, 39, 0.2);
+  color: var(--accent-color);
+}
+
+.admin-layout .logout-button {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.admin-layout .logout-button:hover {
+  background: var(--accent-color);
+  color: var(--primary-color);
+  border-color: var(--accent-color);
+}
+
+.admin-layout {
+  min-height: 100vh;
+  background: var(--surface-muted);
+}
+
+.admin-content {
+  background: var(--surface-muted);
+  padding: 1.5rem 2rem 3rem;
+  min-height: 100vh;
+}
+
+.admin-loading {
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  color: #666;
+}
+
+.orders-api-hint {
+  font-size: 0.85rem;
+  color: #666;
+  background: #fff;
+  border: 1px solid var(--border-soft);
+  padding: 0.5rem 0.75rem;
+  border-radius: 2px;
+  margin-bottom: 1rem;
+}
+
+.order-items-preview {
+  font-size: 0.8rem;
+  background: #fff;
+  padding: 0.5rem;
+  border-radius: 2px;
+  margin-top: 0.5rem;
+  white-space: pre-wrap;
+}
+
+.admin-products h2,
+.orders-container h2,
+.categories-management h2 {
+  font-family: var(--font-display);
+  margin-bottom: 1.5rem;
+}
+
+.admin-products > button,
+.admin-products form button {
+  background: var(--primary-color);
+  color: #fff;
+  border: none;
+  padding: 0.65rem 1.25rem;
+  border-radius: 2px;
+  cursor: pointer;
+  margin-bottom: 1rem;
+}
+
+.admin-products .product-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.25rem;
+}
+
+.admin-products .product-card {
+  padding: 1rem;
+}
+
+.admin-products .product-card img {
+  height: 160px;
+  object-fit: cover;
+  border-radius: 2px;
+}
+
+.admin-products .product-actions button {
+  margin-right: 0.5rem;
+  padding: 0.4rem 0.75rem;
+  border-radius: 2px;
+  border: none;
+  cursor: pointer;
+}
+
+/* Modal */
+.modal-overlay {
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.modal-content {
+  border-radius: 4px;
+  max-width: 900px;
+}
+
+.modal-title {
+  font-family: var(--font-display);
+}
+
+.modal-price,
+.addToCart button {
+  color: var(--primary-color);
+}
+
+/* Shop / category page (legacy — see store-pages.css) */
+.shop-nav {
+  background: #fff;
+  border-bottom: 1px solid var(--border-soft);
+  padding: 1rem 1.5rem;
+  position: sticky;
+  top: var(--header-height);
+  z-index: 50;
+}
+
+.category-pill {
+  display: inline-block;
+  margin: 0 0.25rem;
+  padding: 0.5rem 1.1rem;
+  border-radius: 2px;
+  text-decoration: none;
+  font-size: 0.85rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #333;
+  background: #f0eeeb;
+  transition: all 0.25s ease;
+}
+
+.category-pill.active,
+.category-pill:hover {
+  background: var(--primary-color);
+  color: #fff;
+}
+
+/* Homepage category tiles — fix white-on-white from legacy styles.css */
+.home-section a.category-card--fashion {
+  color: #1a1a1a !important;
+}
+
+.home-section .category-card--fashion .__catogaryTitle {
+  color: #1a1a1a !important;
+}
+
+.shop-section-header h2 {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  letter-spacing: 0.04em;
+  margin-bottom: 1.5rem;
+  padding-top: 2rem;
+}
+
+.shop-container {
+  padding-bottom: 3rem;
+}
+
+@media (max-width: 768px) {
+  .cart-sidebar {
+    width: 100%;
+    right: 100%;
+  }
+  .cart-sidebar.open {
+    right: 0;
+  }
+}

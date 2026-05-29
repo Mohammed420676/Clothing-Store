@@ -1,0 +1,532 @@
+/* client/src/pages/Home.css */
+
+/* Hero Section */
+.hero-section {
+  position: relative;
+  width: 100%;
+  min-height: 550px; /* Default height */
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  color: white; /* Default text color */
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5); /* Subtle text shadow for readability */
+  padding: 20px; /* Padding for mobile */
+}
+
+.hero-content {
+  max-width: 600px;
+  margin-left: 5%; /* Indent content from left */
+  text-align: left;
+}
+
+.hero-content h1 {
+  font-size: 3.8em;
+  margin-bottom: 15px;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.hero-content p {
+  font-size: 1.4em;
+  margin-bottom: 30px;
+  font-weight: 500;
+}
+
+.hero-eyebrow {
+  font-size: 0.95rem;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+  font-weight: 600;
+  color: var(--accent-color, #c9a227);
+}
+
+.hero-fashion::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0.65) 0%, rgba(0, 0, 0, 0.25) 55%, transparent 100%);
+}
+
+.hero-fashion {
+  position: relative;
+}
+
+.hero-fashion .hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-shop-button {
+  background-color: #c9a227;
+  color: white;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.2em;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.hero-shop-button:hover {
+  background-color: #b8921f;
+  transform: translateY(-2px);
+}
+
+.hero-shop-button:active {
+  transform: translateY(0);
+}
+
+/* Icons Section */
+.icons-section {
+  background-color: #ffffff; /* White background */
+  padding: 40px 20px;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 30px;
+  box-shadow: 0 2px 10px #0000000d; /* Subtle shadow */
+}
+.container-1 {
+  width: 90%;
+  max-width: 1420px;
+  margin: 0 auto;
+  padding: 28px;
+  position: relative;
+  z-index: 1;
+  margin-top: -28px;
+  border-radius: 10px;
+}
+
+.icon-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  flex: 1 1 200px; /* Allows items to wrap and grow */
+  max-width: 250px;
+}
+
+.icon-item svg {
+  color: #3498db; /* Blue icons */
+  font-size: 3.5em;
+  margin-bottom: 15px;
+}
+
+.icon-item h4 {
+  font-size: 1.3em;
+  color: #2c3e50;
+  margin-bottom: 5px;
+}
+
+.icon-item p {
+  font-size: 0.95em;
+  color: #666;
+}
+
+/* Featured Products Section */
+.featured-products-section {
+  padding: 50px 20px;
+  /* background-color: #f0f9ff; Light blue background */
+  text-align: center;
+  padding-top: 28px;
+}
+
+.featured-products-section h2 {
+  font-size: 2.8em;
+  color: #2c3e50;
+  margin-bottom: 40px;
+  font-weight: 700;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fill,
+    minmax(280px, 1fr)
+  ); /* Responsive grid */
+  gap: 30px;
+  justify-content: center;
+  max-width: 1200px; /* Limit grid width */
+  margin: 0 auto;
+}
+
+/* Long Banner (Dynamic Category Link) */
+.long-banner-section {
+  position: relative;
+  width: 100%;
+  min-height: 250px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+  padding: 20px;
+  margin-top: 50px;
+}
+
+.long-banner-content {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 80%; /* Text on left */
+  margin-left: 5%;
+  text-align: left;
+}
+
+.long-banner-content h2 {
+  font-size: 2.8em;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.long-banner-shop-button {
+  background-color: #2ecc71; /* Green button */
+  color: white;
+  padding: 15px 30px;
+  border: none;
+  display: flex;
+  align-items: center;
+  height: 80px;
+  border-radius: 10px;
+  font-size: 1.2em;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.long-banner-shop-button:hover {
+  background-color: #27ae60;
+  transform: translateY(-2px);
+}
+
+.long-banner-shop-button:active {
+  transform: translateY(0);
+}
+
+/* Reviews Section */
+.reviews-section {
+  background-color: #f8f8f8; /* Light gray background */
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.reviews-section h2 {
+  font-size: 2.8em;
+  color: #2c3e50;
+  margin-bottom: 40px;
+  font-weight: 700;
+}
+
+.review-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 30px;
+  justify-content: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.review-card {
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 200px; /* Ensure cards have some height */
+}
+
+.review-card p.review-text {
+  font-size: 1.1em;
+  color: #444;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.review-card .reviewer-info {
+  margin-top: auto; /* Push info to bottom */
+  padding-top: 15px;
+  border-top: 1px dashed #eee;
+}
+
+.review-card .reviewer-info h4 {
+  font-size: 1.2em;
+  color: #3498db;
+  margin-bottom: 5px;
+}
+
+.review-card .reviewer-info p {
+  font-size: 0.9em;
+  color: #777;
+  margin: 0;
+}
+
+/* Newsletter Section */
+.newsletter-section {
+  position: relative;
+  width: 100%;
+  min-height: 300px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+  margin-top: 50px;
+}
+
+.newsletter-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.4); /* Dark overlay */
+  border-radius: 15px;
+}
+
+.newsletter-content {
+  position: relative;
+  z-index: 1;
+  max-width: 600px;
+  width: 100%;
+}
+
+.newsletter-content h2 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.newsletter-content p {
+  font-size: 1.1em;
+  margin-bottom: 30px;
+}
+
+.newsletter-form {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap; /* Allow wrapping on small screens */
+}
+
+.newsletter-form input[type="email"] {
+  flex: 1 1 250px; /* Allows input to grow */
+  padding: 15px 20px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.1em;
+  max-width: 350px;
+}
+
+.newsletter-form button {
+  padding: 15px 30px;
+  background-color: #f39c12; /* Orange subscribe button */
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.1em;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.newsletter-form button:hover {
+  background-color: #e67e22;
+  transform: translateY(-2px);
+}
+
+.newsletter-form button:active {
+  transform: translateY(0);
+}
+
+/* General Layout helpers */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+/* Category Grid styling (reused from your Category.jsx) */
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 30px;
+  justify-content: center;
+  padding: 40px 0;
+}
+
+.category-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #fff;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  padding: 25px;
+  text-align: center;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.__catogaryTitle {
+  font-size: 1.5em;
+  color: #2c3e50;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.__catogaryContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.__catogaryImg {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.__catogaryImg img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #3498db;
+  padding: 3px;
+}
+
+.__catogaryBtn {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 10px 20px;
+  font-size: 1em;
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: background-color 0.3s ease;
+}
+
+.__catogaryBtn:hover {
+  background-color: #2980b9;
+}
+
+.btn-arrow {
+  font-size: 1.2em;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 992px) {
+  .hero-content h1 {
+    font-size: 3em;
+  }
+  .hero-content p {
+    font-size: 1.2em;
+  }
+  .hero-shop-button {
+    padding: 12px 25px;
+    font-size: 1.1em;
+  }
+
+  .long-banner-content h2 {
+    font-size: 2.2em;
+  }
+  .long-banner-shop-button {
+    padding: 12px 25px;
+    font-size: 1.1em;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    min-height: 350px;
+    background-size: cover; /* Ensure image covers on smaller screens */
+    background-position: center;
+    text-align: center; /* Center text on small screens */
+    justify-content: center; /* Center content horizontally */
+  }
+  .hero-content {
+    margin-left: 0;
+    max-width: 90%; /* Max width for content on small screens */
+  }
+  .hero-content h1 {
+    font-size: 2.5em;
+  }
+  .hero-content p {
+    font-size: 1em;
+  }
+
+  .icons-section {
+    flex-direction: column;
+    align-items: center;
+  }
+  .icon-item {
+    flex-basis: 100%; /* Stack vertically */
+  }
+
+  .featured-products-section,
+  .reviews-section,
+  .newsletter-section {
+    padding: 40px 15px;
+  }
+  .featured-products-section h2,
+  .reviews-section h2,
+  .newsletter-content h2 {
+    font-size: 2.2em;
+    margin-bottom: 30px;
+  }
+
+  .product-grid,
+  .review-grid {
+    grid-template-columns: 1fr; /* Single column on mobile */
+  }
+
+  .long-banner-section {
+    min-height: 200px;
+    flex-direction: column; /* Stack content vertically */
+    justify-content: center;
+    text-align: center;
+    padding: 30px 15px;
+  }
+  .long-banner-content {
+    max-width: 100%;
+    margin-left: 0;
+  }
+  .long-banner-content h2 {
+    font-size: 2em;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .newsletter-form input[type="email"] {
+    max-width: 100%;
+  }
+}

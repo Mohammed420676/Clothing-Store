@@ -1,0 +1,239 @@
+/* client/src/pages/Profile.css */
+
+.customer-profile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px 20px;
+  background-color: #f8faff; /* Light background for the page */
+  min-height: calc(100vh - 120px); /* Adjust height for header/footer */
+  font-family: "Inter", sans-serif;
+}
+
+.customer-profile h2 {
+  font-size: 2.5em;
+  color: #2c3e50;
+  margin-bottom: 25px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.profile-details,
+.profile-edit-form {
+  /* Apply similar styling to both display and edit modes */
+  background-color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  padding: 40px;
+  width: 100%;
+  max-width: 600px; /* Max width for profile section */
+  margin-bottom: 30px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.profile-details p {
+  font-size: 1.1em;
+  color: #333;
+  line-height: 1.6;
+}
+
+.profile-details strong {
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+.profile-details button,
+.profile-edit-form button {
+  padding: 12px 25px;
+  background-color: #3498db; /* Blue button */
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.05em;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  margin-top: 15px;
+}
+
+.profile-details button:hover,
+.profile-edit-form button:hover {
+  background-color: #2980b9;
+  transform: translateY(-2px);
+}
+
+.profile-details button:active,
+.profile-edit-form button:active {
+  transform: translateY(0);
+}
+
+.profile-edit-form label {
+  display: flex;
+  flex-direction: column;
+  font-size: 1em;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.profile-edit-form input {
+  width: 100%;
+  padding: 12px 15px;
+  margin-top: 8px;
+  border: 1px solid #dcdcdc;
+  border-radius: 8px;
+  font-size: 1em;
+  color: #333;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-edit-form input:focus {
+  border-color: #3498db;
+  box-shadow: 0 0 8px rgba(52, 152, 219, 0.2);
+  outline: none;
+}
+
+.profile-edit-form button[type="submit"] {
+  margin-right: 10px;
+}
+
+.profile-edit-form button[type="button"] {
+  /* For Cancel button */
+  background-color: #ecf0f1; /* Light gray */
+  color: #333;
+  box-shadow: none;
+}
+
+.profile-edit-form button[type="button"]:hover {
+  background-color: #bdc3c7; /* Darker gray on hover */
+}
+
+hr {
+  border: none;
+  border-top: 1px dashed #e0e0e0; /* Dashed line for separation */
+  width: 100%;
+  max-width: 700px; /* Match max width of sections */
+  margin: 30px 0;
+}
+
+.customer-profile h3 {
+  font-size: 1.8em;
+  color: #2c3e50;
+  margin-bottom: 20px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.order-history-list {
+  list-style: none;
+  padding: 0;
+  width: 100%;
+  max-width: 700px; /* Max width for order history */
+}
+
+.order-history-item {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  padding: 25px;
+  margin-bottom: 20px;
+  border-left: 5px solid #3498db; /* Accent bar on the left */
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.order-history-item p {
+  font-size: 0.95em;
+  color: #555;
+  margin: 0;
+}
+
+.order-history-item strong {
+  color: #2c3e50;
+}
+
+.view-order-details-link {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 15px;
+  background-color: #2ecc71; /* Green for view details */
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 0.9em;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+.view-order-details-link:hover {
+  background-color: #27ae60;
+}
+
+.profile-error,
+.profile-no-data {
+  color: #e74c3c;
+  font-size: 1.2em;
+  background-color: #fcebeb;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #e74c3c;
+  text-align: center;
+  max-width: 500px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .customer-profile {
+    padding: 20px 15px;
+  }
+
+  .customer-profile h2 {
+    font-size: 2em;
+  }
+
+  .profile-details,
+  .profile-edit-form {
+    padding: 25px;
+    margin-bottom: 20px;
+  }
+
+  .profile-details p,
+  .profile-edit-form label,
+  .order-history-item p {
+    font-size: 0.9em;
+  }
+
+  .profile-details button,
+  .profile-edit-form button,
+  .view-order-details-link {
+    padding: 10px 20px;
+    font-size: 0.95em;
+  }
+
+  .customer-profile h3 {
+    font-size: 1.5em;
+  }
+
+  .order-history-item {
+    padding: 20px;
+    margin-bottom: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .customer-profile {
+    padding: 15px 10px;
+  }
+  .profile-details,
+  .profile-edit-form,
+  .order-history-list {
+    max-width: 100%; /* Full width on very small screens */
+  }
+}
